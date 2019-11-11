@@ -1,6 +1,6 @@
 ## Releasing a new version
 
-In this example, suppose the latest release is 0.4.1 and the project is currently at version 0.4.2-SNAPSHOT. We will be performing a release of version 0.4.2 and then updating the project to version 0.4.3-SNAPSHOT.
+In this example, suppose the latest release is `0.4.1` and the project is currently at version `0.4.2-SNAPSHOT`. We will be performing a release of version `0.4.2` and then updating the project to version `0.4.3-SNAPSHOT`.
 
 1. Run the task: `./gradlew updateVersion -PnextVersion=0.4.2`
 1. Run the task: `./gradlew publish` to publish release artifacts to maven central staging
