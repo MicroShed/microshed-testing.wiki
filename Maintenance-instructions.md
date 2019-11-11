@@ -17,7 +17,8 @@ In this example, suppose the latest release is `0.4.1` and the project is curren
     ```
 1. If the new release test out OK, press the `Close` button to close the staging repository.
 1. Press the `Release` button to release the artifacts to Maven Central.
-1. Update to the next development snapshot version: `./gradlew updateVersion -PnextVersion=0.4.3-SNAPSHOT`
+1. Draft a new release on Github: https://github.com/MicroShed/microshed-testing/releases
+1. Update to the next development snapshot version: `./gradlew updateVersion -PnextVersion=0.4.3-SNAPSHOT` and make a PR with these changes
 
 ## Checking for dependency updates
 
