@@ -2,6 +2,7 @@
 
 In this example, suppose the latest release is `0.4.1` and the project is currently at version `0.4.2-SNAPSHOT`. We will be performing a release of version `0.4.2` and then updating the project to version `0.4.3-SNAPSHOT`.
 
+1. Ensure you have completed the one-time setup steps
 1. Run the task: `./gradlew updateVersion -PnextVersion=0.4.2`
 1. Run the task: `./gradlew publish` to publish release artifacts to maven central staging
 1. Log in to your Sonatype account at https://oss.sonatype.org/
@@ -19,6 +20,23 @@ In this example, suppose the latest release is `0.4.1` and the project is curren
 1. Press the `Release` button to release the artifacts to Maven Central.
 1. Draft a new release on Github: https://github.com/MicroShed/microshed-testing/releases
 1. Update to the next development snapshot version: `./gradlew updateVersion -PnextVersion=0.4.3-SNAPSHOT` and make a PR with these changes
+
+## One-time setup
+
+1. Create a file at `~/.gradle/gradle.properties` with the contents:
+    ```
+    # See this doc for how to obtain these values:
+    # https://docs.gradle.org/current/userguide/signing_plugin.html#sec:signatory_credentials
+    signing.keyId=...
+    signing.password=...
+    signing.secretKeyRingFile=/path/to/home/.gnupg/secring.gpg
+ 
+    sonatypeUsername=...
+    sonatypePassword=...
+
+    ossrhUsername=...
+    ossrhPassword=...
+    ```
 
 ## Checking for dependency updates
 
